@@ -1,0 +1,6 @@
+{
+  "name": "Estudio Contable CLF",
+  "description": "Sitio web oficial y búnker corporativo del Estudio Contable CLF. Asesoría impositiva, societaria y financiera premium para empresarios, S.R.L. y S.A. en Argentina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
